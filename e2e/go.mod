@@ -1,6 +1,6 @@
 module github.com/Skarlso/crd-bootstrap/e2e
 
-go 1.27.1
+go 1.27.4
 
 require (
 	k8s.io/apimachinery v0.36.1
