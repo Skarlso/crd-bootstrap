@@ -1,6 +1,6 @@
 module github.com/Skarlso/crd-bootstrap
 
-go 1.27.4
+go 1.27.5
 
 replace github.com/imdario/mergo => dario.cat/mergo v1.0.1
 
