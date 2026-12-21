@@ -21,7 +21,7 @@ import (
 
 	"github.com/fluxcd/pkg/apis/meta"
 	v1 "k8s.io/api/core/v1"
-	apiextensionsv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
+	apiextensionsv1 "k8s.io/apiextensions-api/pkg/apis/apiextensions/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 )
 
@@ -171,7 +171,12 @@ type BootstrapSpec struct {
 	// +optional
 	Version Version `json:"version,omitempty"`
 
+	// controller-gen only knows JSON under the old apiextensions-apiserver import path, hence the markers.
+
 	// Template defines a set of values to test a new version against.
+	// +kubebuilder:validation:Schemaless
+	// +kubebuilder:validation:Type=object
+	// +kubebuilder:pruning:PreserveUnknownFields
 	// +optional
 	Template map[string]*apiextensionsv1.JSON `json:"template,omitempty"`
 

@@ -183,7 +183,7 @@ spec:
                           name:
                             default: ""
                             description: |-
-                              Name of the referent.
+                              name of the referent.
                               This field is effectively required, but due to backwards compatibility is
                               allowed to be empty. Instances of this type with an empty value here are
                               almost certainly wrong.
@@ -221,7 +221,7 @@ spec:
                           name:
                             default: ""
                             description: |-
-                              Name of the referent.
+                              name of the referent.
                               This field is effectively required, but due to backwards compatibility is
                               allowed to be empty. Instances of this type with an empty value here are
                               almost certainly wrong.
@@ -255,7 +255,7 @@ spec:
                           name:
                             default: ""
                             description: |-
-                              Name of the referent.
+                              name of the referent.
                               This field is effectively required, but due to backwards compatibility is
                               allowed to be empty. Instances of this type with an empty value here are
                               almost certainly wrong.
@@ -277,7 +277,7 @@ spec:
                           name:
                             default: ""
                             description: |-
-                              Name of the referent.
+                              name of the referent.
                               This field is effectively required, but due to backwards compatibility is
                               allowed to be empty. Instances of this type with an empty value here are
                               almost certainly wrong.
@@ -294,11 +294,10 @@ spec:
                     type: object
                 type: object
               template:
-                additionalProperties:
-                  x-kubernetes-preserve-unknown-fields: true
                 description: Template defines a set of values to test a new version
                   against.
                 type: object
+                x-kubernetes-preserve-unknown-fields: true
               version:
                 description: |-
                   Version defines constraints for sources to check against. It can either be a semver constraint or a Digest
@@ -338,6 +337,7 @@ spec:
                       format: date-time
                       type: string
                     message:
+                      default: ""
                       description: |-
                         message is a human readable message indicating details about the transition.
                         This may be an empty string.
@@ -376,7 +376,6 @@ spec:
                       type: string
                   required:
                   - lastTransitionTime
-                  - message
                   - reason
                   - status
                   - type

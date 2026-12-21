@@ -7,7 +7,7 @@ import (
 
 	"github.com/pb33f/libopenapi"
 	whatchanged "github.com/pb33f/libopenapi/what-changed"
-	apiextensionsv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
+	apiextensionsv1 "k8s.io/apiextensions-api/pkg/apis/apiextensions/v1"
 )
 
 const schemaEnvelopeTemplate = `openapi: "3.0.0"
