@@ -294,14 +294,10 @@ spec:
                     type: object
                 type: object
               template:
-                additionalProperties:
-                  description: |-
-                    JSON represents any valid JSON value.
-                    These types are supported: bool, int64, float64, string, []interface{}, map[string]interface{} and nil.
-                  type: object
                 description: Template defines a set of values to test a new version
                   against.
                 type: object
+                x-kubernetes-preserve-unknown-fields: true
               version:
                 description: |-
                   Version defines constraints for sources to check against. It can either be a semver constraint or a Digest
