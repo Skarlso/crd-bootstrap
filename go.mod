@@ -2,8 +2,6 @@ module github.com/Skarlso/crd-bootstrap
 
 go 1.27.5
 
-replace github.com/imdario/mergo => dario.cat/mergo v1.0.1
-
 require (
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/docker/cli v29.10.2+incompatible
@@ -15,6 +13,7 @@ require (
 	golang.org/x/oauth2 v0.38.0
 	helm.sh/helm/v3 v3.22.2
 	k8s.io/api v0.38.0
+	k8s.io/apiextensions-api v0.38.0
 	k8s.io/apiextensions-apiserver v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
@@ -119,7 +118,6 @@ require (
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gotest.tools/v3 v3.4.0 // indirect
-	k8s.io/apiextensions-api v0.38.0 // indirect
 	k8s.io/apiserver v0.38.0 // indirect
 	k8s.io/cli-runtime v0.37.3 // indirect
 	k8s.io/component-base v0.38.0 // indirect
