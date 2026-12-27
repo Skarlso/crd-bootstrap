@@ -7,8 +7,8 @@ require (
 	github.com/docker/cli v29.10.2+incompatible
 	github.com/fluxcd/pkg/apis/meta v1.40.0
 	github.com/fluxcd/pkg/runtime v0.124.0
-	github.com/fluxcd/pkg/ssa v0.86.0
-	github.com/pb33f/libopenapi v0.45.5
+	github.com/fluxcd/pkg/ssa v0.87.0
+	github.com/pb33f/libopenapi v0.46.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/oauth2 v0.38.0
 	helm.sh/helm/v3 v3.22.2
